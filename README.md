@@ -25,10 +25,10 @@ The app uses in-memory data only and does not require a database, following the 
 **Ej Pineda** – Group Leader and Overall Coordination  
 Led the group, coordinated task assignments, checked requirements, tested features, and helped finalize the documentation.
 
-**Khristian Pradilla** – Core Logic and App Structure  
+**Aaron Lozano** – Core Logic and App Structure  
 Worked on the main app structure, task list management, CRUD functionality, and navigation between screens.
 
-**Aaron Lozano** – UI Layout and Design  
+**Khristian Pradilla** – UI Layout and Design  
 Focused on the task board layout, card design, sprint summary containers, and overall UI spacing and alignment.
 
 **Adrian Anunciacion** – Task Form and Validation  
@@ -174,3 +174,4 @@ To reduce repeated code, the app uses reusable widgets, including:
 ## Project Structure
 
 The project is organized into models, widgets, and screen files to keep the code clean and easy to understand.
+
