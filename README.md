@@ -2,39 +2,23 @@
 
 ## Midterm Lab Activity 3 – Group Project
 
----
-
-## Project Description
-
-MiniJira Board is a simple task management application inspired by Jira.  
-The app allows users to organize tasks within a sprint by tracking their priority and status.
-
-Users can add, edit, delete, and view tasks in a scrollable list.  
-A live sprint summary shows the current progress of tasks.
-
-The app uses in-memory data only and does not require a database, following the instructions of the activity.
-
----
-
-## Group Information
-
-**Group Name:** MiniJira Board Team
+## Group 7
 
 ### Group Members and Roles
 
-**Ej Pineda** – Group Leader and Overall Coordination  
+**PINEDA, Eldrin Josh** – Group Leader and Overall Coordination  
 Led the group, coordinated task assignments, checked requirements, tested features, and helped finalize the documentation.
 
-**Aaron Lozano** – Core Logic and App Structure  
+**LOZANO, Aaron Daniel** – Core Logic and App Structure  
 Worked on the main app structure, task list management, CRUD functionality, and navigation between screens.
 
-**Khristian Pradilla** – UI Layout and Design  
+**PRADILLA, Khristian Carl** – UI Layout and Design  
 Focused on the task board layout, card design, sprint summary containers, and overall UI spacing and alignment.
 
-**Adrian Anunciacion** – Task Form and Validation  
+**ANUNCIATION, Adrian** – Task Form and Validation  
 Implemented the add and edit task form, dropdown selections, and description character counter with color changes.
 
-**Ed Castillo** – Reusable Widgets and UI Components  
+**CASTILLO, Ed Clarence** – Reusable Widgets and UI Components  
 Created reusable widgets such as task cards, stat boxes, and priority labels to avoid repeated UI code.
 
 All members contributed through planning, coding, debugging, and group discussions.
@@ -50,8 +34,6 @@ Install required dependencies:
 
 - flutter pub get
 - flutter run
-
-No database setup is needed since the app uses in-memory storage.
 
 ---
 
@@ -171,7 +153,5 @@ To reduce repeated code, the app uses reusable widgets, including:
 
 ---
 
-## Project Structure
 
-The project is organized into models, widgets, and screen files to keep the code clean and easy to understand.
 
